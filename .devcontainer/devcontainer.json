@@ -7,7 +7,7 @@
 	"features": {
 		"ghcr.io/itsmechlark/features/postgresql:1": {},
 		"ghcr.io/itsmechlark/features/rabbitmq-server:1": {},
-		"ghcr.io/devcontainers/features/docker-in-docker:2": {}
+		"ghcr.io/devcontainers/features/docker-in-docker:4": {}
 	},
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	// "features": {},
